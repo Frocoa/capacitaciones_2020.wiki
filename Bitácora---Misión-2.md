@@ -1,1 +1,5 @@
-Aqui voy a poner lo de la mision 2
+La segunda misión que tuve que realizar en DuckieTown fue programar un par de movimientos básicos para el duckiebot. Para hacer esto, en primer lugar, tuve que hacer un fork del repositorio en GitHub de DuckieTown. 
+
+Todo iba correctamente hasta que intenté probar los movimientos que había preparado, pues al intentar correr el simulador ocurría un error en el que no se detectaba el modulo cv2 el cual era importado en el archivo de mov_duckiebot.py. Demoré aproximadamente 5 horas en total hasta lograr solucionar el error gracias a la ayuda del auxiliar Felipe San Martin, instalando un componente de Windows que me faltaba.
+
+Finalmente logré completar la misión añadiendo un movimiento para retroceder (s), para ir adelante-derecha (e), adelante izquierda (q), atras derecha (d) y atrás izquierda (a).
