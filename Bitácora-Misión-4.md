@@ -6,7 +6,7 @@ La mayor dificultad que me encontré a la hora de realizar este desafío fue que
 
 Al final logré completar la misión, implementando el freno de emergencia y la luz roja de dramatismo como se puede ver en la siguiente imagen.
 
-![](https://ibb.co/hXwq9PW)
+![](https://i.ibb.co/n3tWmHc/Patos.png)
 
 
 
